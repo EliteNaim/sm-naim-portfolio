@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#ffffff">
 <title>SM Naim</title>
-<meta name="description" content="SM Naim: AI engineer, researcher and startup founder. MEXT Scholar, MS in Computer Science at the University of Yamanashi.">
+<meta name="description" content="SM Naim: AI researcher, founder and web builder. MEXT Scholar. MEXT Scholar, MS in Computer Science at the University of Yamanashi (Mao, Zhu &amp; Buayai Lab). Publications, dataset, projects, awards, and help with websites and online presence.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
@@ -282,6 +282,45 @@ img{max-width:100%;display:block}
 .gallery img{width:100%;height:100%;object-fit:cover}
 @media (max-width:760px){.gallery{grid-template-columns:1fr 1fr}}
 .tl-img{margin-top:14px;width:100%;max-width:420px;aspect-ratio:3/2;object-fit:cover;border-radius:14px;border:1px solid var(--line)}
+/* research */
+.pubs{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.pubs li{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:start;padding:16px 0;border-bottom:1px solid var(--line)}
+.pubs .t{font-weight:700;font-size:16px;line-height:1.4}
+.pubs .a{color:var(--muted);font-size:14px;margin-top:4px}
+.pubs .v{font:500 12.5px/1.5 var(--mono);color:var(--muted);margin-top:4px}
+.linkbtn{font-size:13px;font-weight:700;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:7px 12px;white-space:nowrap;text-decoration:none}
+@media (hover:hover){.linkbtn:hover{background:var(--accent);color:var(--bg)}}
+@media (max-width:640px){.pubs li{grid-template-columns:1fr}.pubs .linkbtn{justify-self:start}}
+.card a{color:var(--accent)}
+/* digital presence */
+.svc .card h3{margin-top:4px}
+.svc .card p{color:var(--muted);font-size:14.5px;margin-top:6px}
+.proof{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:20px}
+.proof div{border-left:3px solid var(--accent);padding-left:12px}
+.proof b{display:block;font-size:22px;font-weight:800}
+.proof span{font-size:13.5px;color:var(--muted)}
+@media (max-width:760px){.proof{grid-template-columns:1fr 1fr}}
+.avail{margin-top:22px;background:var(--soft);border:1px solid var(--line);border-radius:18px;padding:20px 22px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.avail p{color:var(--muted);font-size:15px;max-width:64ch}
+.xtag{display:inline-block;font:500 11px/1 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:4px 8px;margin-left:8px;vertical-align:middle}
+.dgal{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.dgal figure{margin:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--soft);display:flex;flex-direction:column}
+.dgal .im{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;background:var(--soft)}
+.dgal img{max-width:100%;max-height:100%;object-fit:contain}
+.dgal .wide{grid-column:span 2}
+.dgal .wide .im{aspect-ratio:16/6.2}
+.dgal figcaption{padding:12px 14px;font-size:13.5px;color:var(--muted);background:var(--bg);border-top:1px solid var(--line)}
+.dgal figcaption b{display:block;color:var(--ink);font-size:14.5px;margin-bottom:2px}
+@media (max-width:900px){.dgal{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.dgal{grid-template-columns:1fr}.dgal .wide{grid-column:auto}.dgal .wide .im{aspect-ratio:16/8}}
+.ico{width:40px;height:40px;padding:9px;border-radius:12px;background:var(--accent-soft);stroke:var(--accent);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:10px;display:block}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:s}
+.steps li{position:relative;border:1px solid var(--line);border-radius:16px;padding:18px}
+.steps .n{display:inline-flex;width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;font-size:14px;align-items:center;justify-content:center;margin-bottom:10px}
+.steps b{display:block;font-size:16px}
+.steps p{color:var(--muted);font-size:14px;margin-top:4px}
+@media (max-width:900px){.steps{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.steps{grid-template-columns:1fr}}
 /* experience */
 .timeline{list-style:none;margin:0;padding:0}
 .timeline li{display:grid;grid-template-columns:180px 1fr;gap:32px;padding:0 0 28px}
@@ -321,15 +360,17 @@ img{max-width:100%;display:block}
     <a class="logo" href="#home">SM Naim<span>.</span></a>
     <ul class="tabs" id="tabs">
       <li><a href="#home">Home</a></li>
+      <li><a href="#digital">Web &amp; Digital</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#education">Education</a></li>
+      <li><a href="#research">Research</a></li>
       <li><a href="#portfolio">Portfolio</a></li>
       <li><a href="#awards">Awards</a></li>
       <li><a href="#events">Events</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
-    <span class="counter" id="counter">01 / 08</span>
+    <span class="counter" id="counter">01 / 10</span>
   </div>
 </header>
 
@@ -345,13 +386,15 @@ img{max-width:100%;display:block}
         <div class="badge b1"><b>🥈 2nd Place</b>IEB Project Competition</div>
         <div class="badge b2"><b>🇯🇵 MEXT Scholar</b>University of Yamanashi</div>
         <div class="badge b3"><b>Top 10 / 786</b>GP FutureMakers</div>
-        <div class="badge b4"><b>৳240K raised</b>AquaSense startup</div>
+        <div class="badge b4"><b>2 papers + dataset</b>First author, 2025</div>
       </div>
       <h1>SM Naim</h1>
-      <p class="role-line">I'm an <span class="word" id="roleWord">AI Engineer</span></p>
-      <p class="sub">I build AI and IoT solutions for real-world problems, from smart fish farming to environmental monitoring.</p>
+      <p class="role-line">I'm an <span class="word" id="roleWord">AI Researcher</span></p>
+      <p class="sub">I research computer vision for agricultural robots, build AI and IoT solutions for real-world problems, and help organisations present themselves well online.</p>
       <div class="ctas">
         <a class="btn primary" href="#portfolio">View my work →</a>
+        <a class="btn ghost" href="#digital">Web &amp; design work</a>
+        <a class="btn ghost" href="#research">Research &amp; papers</a>
         <a class="btn ghost" href="#awards">See achievements</a>
         <a class="btn ghost" href="https://www.linkedin.com/in/sm-naim-982341251/" target="_blank" rel="noopener">LinkedIn ↗</a>
       </div>
@@ -371,9 +414,9 @@ img{max-width:100%;display:block}
           <p class="lead">ECE graduate from Khulna University, now an <em>MS Computer Science</em> student in Japan. I co-founded an AI + IoT startup, trained at Grameenphone, and love teaching what I learn.</p>
           <div class="hm-facts">
             <div><b>Yamanashi, Japan</b><span>Based in</span></div>
-            <div><b>AI · IoT · AR/VR</b><span>Focus</span></div>
-            <div><b>Mao, Zhu &amp; Bhuyai Lab</b><span>Research lab</span></div>
-            <div><b>2 publications</b><span>Q1 &amp; Q3 journals</span></div>
+            <div><b>Computer vision · Robotics · AI</b><span>Focus</span></div>
+            <div><b><a href="https://vc.media.yamanashi.ac.jp/?lang=en" target="_blank" rel="noopener" style="color:inherit">Mao, Zhu &amp; Buayai Lab</a></b><span>Research lab</span></div>
+            <div><b>2 papers + 1 dataset</b><span>First author · <a href="#research" style="color:inherit">see research</a></span></div>
           </div>
         </div>
       </div>
@@ -391,7 +434,7 @@ img{max-width:100%;display:block}
         <div class="hm-head"><div><p class="kicker">03 · Awards</p><h2>Recent wins</h2></div><a class="see-all" href="#awards">All 11 awards →</a></div>
         <div class="hm-strip">
           <a class="go" href="#awards"><figure><img src="ieb.webp" alt="IEB Project Competition award" loading="lazy"></figure><div class="cap"><b>IEB Project Competition</b><span><span class="rk">2nd Place</span> · 2026</span></div></a>
-          <a class="go" href="#awards"><figure><img src="connect.webp" alt="Bangladesh Startup Connect prize" loading="lazy"></figure><div class="cap"><b>Startup Connect</b><span><span class="rk">1st Runner-Up</span> · 2025</span></div></a>
+          <a class="go" href="#awards"><figure><img src="connect.webp" alt="YIC Bangladesh 2025 prize" loading="lazy"></figure><div class="cap"><b>YIC Bangladesh</b><span><span class="rk">1st Runner-Up</span> · 2025</span></div></a>
           <a class="go" href="#awards"><figure><img src="birdsai.webp" alt="GP FutureMakers finale" loading="lazy"></figure><div class="cap"><b>GP FutureMakers</b><span><span class="rk">Top 10</span> · 2025</span></div></a>
           <a class="go" href="#awards"><figure><img src="best.webp" alt="Best Student Award" loading="lazy"></figure><div class="cap"><b>Best Student Award</b><span><span class="rk">Winner</span> · 2025</span></div></a>
         </div>
@@ -419,7 +462,7 @@ img{max-width:100%;display:block}
           <a class="go" href="#experience"><p class="label"><span>Experience</span><span>→</span></p>
             <ul class="mini">
               <li><span class="w">2024 – now</span><div><b>Co-founder</b><br><span>AquaSense</span></div></li>
-              <li><span class="w">2025 – 2026</span><div><b>Vice Chairperson</b><br><span>IEEE KU Student Branch</span></div></li>
+              <li><span class="w">2025</span><div><b>Research Assistant</b><br><span>Research &amp; Innovation Centre, KU</span></div></li>
               <li><span class="w">2025</span><div><b>Data Science Trainee</b><br><span>Grameenphone Ltd</span></div></li>
             </ul>
           </a>
@@ -427,10 +470,41 @@ img{max-width:100%;display:block}
       </div>
 
       <div class="hm-cta">
-        <div><h2>Let's build something together.</h2><p>Want to talk about AI, IoT or my projects? Reach out on LinkedIn.</p></div>
+        <div><h2>Let's build something together.</h2><p>Research, AI projects, or help with a website and online presence: get in touch.</p></div>
         <a class="btn primary" href="#contact">Get in touch →</a>
       </div>
 
+    </div>
+  </section>
+
+  <!-- WEB & DIGITAL -->
+  <section class="slide svc" id="s-digital" data-id="digital" aria-label="Web and Digital">
+    <div class="wrap">
+      <div class="slide-head"><div><p class="kicker">Web &amp; Digital Experience</p><h2>Websites, design and online presence</h2></div><p>I build websites, write and design content, and help people and organisations look professional and get found online.</p></div>
+      <div class="proof" style="margin-top:0">
+        <div><b>200+</b><span>Designs made in Canva (Canva milestone badge)</span></div>
+        <div><b>This site</b><span>Designed, written and deployed by me (GitHub + Vercel)</span></div>
+        <div><b>860+</b><span>LinkedIn followers; one post reached 3,600+ impressions</span></div>
+        <div><b>30+</b><span>Events promoted and run with ROUTER and IEEE KU</span></div>
+      </div>
+      <p class="subhead">How I can help</p>
+      <div class="grid2">
+        <div class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M7 6h.01M10 6h.01M8 14l-2-2 2-2M16 10l2 2-2 2M13 9l-2 6"/></svg><p class="role">Website</p><h3>Build or improve your website</h3><p>Clean, fast, mobile-friendly pages. Clear structure and wording, and the basics that help Google find you.</p></div>
+        <div class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg><p class="role">LinkedIn</p><h3>Company page and personal branding</h3><p>Set up and manage a LinkedIn company page, polish profiles and banners, and plan posts that build trust.</p></div>
+        <div class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg><p class="role">Facebook &amp; Instagram</p><h3>Social media presence</h3><p>Start and run pages with regular posts, on-brand graphics and short videos for the audience you want to reach.</p></div>
+        <div class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><p class="role">Results</p><h3>Track what works</h3><p>Use page and post analytics to see what brings visitors and enquiries, and report it simply.</p></div>
+      </div>
+      <p class="subhead">How I would work with you</p>
+      <ol class="steps">
+        <li><span class="n">1</span><b>Review</b><p>Check the website, search results and social pages, and list quick wins.</p></li>
+        <li><span class="n">2</span><b>Plan</b><p>Agree on audience, message and a simple monthly content plan.</p></li>
+        <li><span class="n">3</span><b>Build</b><p>Improve pages, set up profiles, and prepare posts and graphics.</p></li>
+        <li><span class="n">4</span><b>Grow</b><p>Post regularly, track results, and adjust every month.</p></li>
+      </ol>
+      <div class="avail">
+        <p><b>Available now:</b> part-time, up to 28 hours a week, working remotely. Based in Japan with permission for part-time work.</p>
+        <a class="btn primary" href="#contact">Get in touch →</a>
+      </div>
     </div>
   </section>
 
@@ -442,18 +516,20 @@ img{max-width:100%;display:block}
         <div class="prose">
           <p>I'm an Electronics &amp; Communication Engineer who loves turning AI, IoT and data into products people can actually use.</p>
           <p>I graduated from Khulna University in 3 years and 10 months, ranked 2nd in my discipline, and received the Best Student Award 2025. Along the way I co-founded AquaSense, an AI and IoT startup for smart fish farming, trained with the data team at Grameenphone, and led student communities at IEEE and ROUTER.</p>
-          <p>Today I'm doing my Master's in Computer Science at the University of Yamanashi as a MEXT Scholar, researching AR/VR and AI for smart agriculture.</p>
+          <p>Today I'm doing my Master's in Computer Science at the University of Yamanashi as a MEXT Scholar in the Mao, Zhu &amp; Buayai Lab, researching video segmentation so that agricultural robots can understand the scene around them.</p>
+          <p>I also design and build websites, including this one, and enjoy helping people and small businesses become easier to find and more trusted online.</p>
         </div>
         <ul class="facts">
           <li><span>Based in</span><b>Yamanashi, Japan</b></li>
           <li><span>From</span><b>Khulna, Bangladesh</b></li>
-          <li><span>Focus</span><b>AI, IoT, AR/VR, Data Science</b></li>
-          <li><span>Currently</span><b>MS CS, Mao, Zhu &amp; Bhuyai Lab</b></li>
+          <li><span>Focus</span><b>Computer Vision, Robotics, AI, IoT</b></li>
+          <li><span>Currently</span><b>MS CS, Mao, Zhu &amp; Buayai Lab</b></li>
         </ul>
       </div>
-      <div class="grid3 skills" style="margin-top:32px">
+      <div class="grid2 skills" style="margin-top:32px">
         <div class="card"><h3>AI &amp; Data</h3><div class="pill-row"><span class="pill">Machine Learning</span><span class="pill">Computer Vision</span><span class="pill">Data Analysis</span><span class="pill">Feature Engineering</span><span class="pill">Prompt Engineering</span></div></div>
         <div class="card"><h3>Hardware &amp; Tools</h3><div class="pill-row"><span class="pill">Python</span><span class="pill">SQL</span><span class="pill">OpenCV</span><span class="pill">Arduino</span><span class="pill">IoT Sensors</span><span class="pill">Drones</span><span class="pill">GitHub</span></div></div>
+        <div class="card"><h3>Web &amp; Digital</h3><div class="pill-row"><span class="pill">HTML / CSS / JS</span><span class="pill">GitHub + Vercel</span><span class="pill">SEO basics</span><span class="pill">LinkedIn content</span><span class="pill">Canva</span><span class="pill">Short-form video</span></div></div>
         <div class="card"><h3>Leadership</h3><div class="pill-row"><span class="pill">Pitching</span><span class="pill">Public Speaking</span><span class="pill">Team Management</span><span class="pill">Event Management</span><span class="pill">Strategic Planning</span></div></div>
       </div>
     </div>
@@ -471,9 +547,10 @@ img{max-width:100%;display:block}
           <ul>
             <li>MEXT Scholarship (University Recommendation), full tuition and stipend</li>
             <li>Advanced AI &amp; Electronics Priority Program</li>
-            <li>Mao, Zhu &amp; Bhuyai Lab, smart agriculture research team</li>
+            <li><a href="https://vc.media.yamanashi.ac.jp/?lang=en" target="_blank" rel="noopener">Mao, Zhu &amp; Buayai Lab</a>: robots and intelligent systems for agriculture</li>
+            <li>Research: video segmentation for agricultural robot perception</li>
           </ul>
-          <div class="pill-row"><span class="pill">AR / VR</span><span class="pill">AI</span><span class="pill">Smart Agriculture</span></div>
+          <div class="pill-row"><span class="pill">Computer Vision</span><span class="pill">Robotics</span><span class="pill">Smart Agriculture</span></div>
         </article>
         <article class="card">
           <p class="when">Jan 2022 – Jan 2026</p>
@@ -483,6 +560,7 @@ img{max-width:100%;display:block}
             <li>CGPA 3.80, ranked 2nd in the discipline</li>
             <li>Four merit scholarships in four years</li>
             <li>Best Student Award 2025, presented by the Vice-Chancellor</li>
+            <li>Thesis: integrated IoT–AI framework for sustainable aquaculture</li>
             <li>Delivered the opening speech at the graduation ceremony</li>
           </ul>
           <div class="pill-row"><span class="pill">Rank 2</span><span class="pill">Best Student 2025</span></div>
@@ -491,11 +569,13 @@ img{max-width:100%;display:block}
       <div class="grid2" style="margin-top:20px">
         <div class="card">
           <p class="kicker">Research</p>
-          <h3 style="margin-top:0">Publications</h3>
+          <h3 style="margin-top:0">Publications and dataset</h3>
           <ul class="list">
-            <li><div><b>Aquaculture water quality</b><br><span>Water (MDPI) · Q1 journal · with Abdullah-Al Nahid and Prosenjit Das</span></div><a class="yr" href="https://lnkd.in/gesqFFtM" target="_blank" rel="noopener">Read ↗</a></li>
-            <li><div><b>Second publication</b><br><span>Q3 journal</span></div></li>
+            <li><div><b>Water (MDPI, Q1), 2025</b><br><span>Aquaculture water-quality classification · first author</span></div></li>
+            <li><div><b>IJACSA, 2025</b><br><span>Glioma classification · first author</span></div></li>
+            <li><div><b>KU-BD-Fish dataset</b><br><span>Mendeley Data · 26 fish species</span></div></li>
           </ul>
+          <p style="margin-top:14px"><a href="#research">Full list with links →</a></p>
         </div>
         <div class="card">
           <p class="kicker">Certifications</p>
@@ -509,6 +589,45 @@ img{max-width:100%;display:block}
           </ul>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- RESEARCH -->
+  <section class="slide" id="s-research" data-id="research" aria-label="Research">
+    <div class="wrap">
+      <div class="slide-head"><div><p class="kicker">Research</p><h2>Research, papers and data</h2></div><p>Computer vision and explainable machine learning, from fish farms to agricultural robots.</p></div>
+      <div class="grid2">
+        <article class="card">
+          <p class="when">Oct 2026 – Present</p>
+          <h3>Graduate Researcher</h3>
+          <p class="org"><a href="https://vc.media.yamanashi.ac.jp/?lang=en" target="_blank" rel="noopener" style="color:inherit">Mao, Zhu &amp; Buayai Lab</a>, University of Yamanashi</p>
+          <ul>
+            <li>Video segmentation of the environment so that an agricultural robot understands the real scene and where it is going in a field.</li>
+            <li>The lab builds robots and intelligent systems for agriculture.</li>
+          </ul>
+          <div class="pill-row"><span class="pill">Video segmentation</span><span class="pill">Robot perception</span><span class="pill">Smart agriculture</span></div>
+        </article>
+        <article class="card">
+          <p class="when">2025</p>
+          <h3>Undergraduate Research Assistant</h3>
+          <p class="org">Research and Innovation Centre, Khulna University</p>
+          <ul>
+            <li>Water quality: XGBoost tuned with the Honey Badger Algorithm on 4,300 samples, 98.05% mean accuracy; decisions explained with SHAP and DiCE.</li>
+            <li>Built and openly released the KU-BD-Fish image dataset of 26 freshwater fish species; fine-tuned a Vision Transformer (100% on held-out segmented images).</li>
+            <li>Glioma subtyping from TCGA clinical and genomic data: Harris Hawks-tuned gradient boosting, 88.4% accuracy.</li>
+          </ul>
+          <div class="pill-row"><span class="pill">Explainable AI</span><span class="pill">Vision Transformer</span><span class="pill">Optimisation</span></div>
+        </article>
+      </div>
+      <p class="subhead">Publications</p>
+      <ul class="pubs">
+        <li><div><p class="t">Aquaculture Water Quality Classification Using XGBoost Classifier Model Optimized by the Honey Badger Algorithm with SHAP and DiCE-Based Explanations</p><p class="a"><b>S. M. Naim</b>, P. Das, J.-J. Tiang, A.-A. Nahid</p><p class="v">Water (MDPI, Q1) · 17(20):2993 · 2025 · doi:10.3390/w17202993</p></div><a class="linkbtn" href="https://doi.org/10.3390/w17202993" target="_blank" rel="noopener">Read paper ↗</a></li>
+        <li><div><p class="t">Glioma Classification Using Harris Hawks-Driven Optimized Gradient Boosting Classifier Along with SHAP-Based Interpretability</p><p class="a"><b>S. M. Naim</b>, J.-J. Tiang, A.-A. Nahid</p><p class="v">IJACSA · 16(10) · 2025 · doi:10.14569/IJACSA.2025.0161091</p></div><a class="linkbtn" href="https://doi.org/10.14569/IJACSA.2025.0161091" target="_blank" rel="noopener">Read paper ↗</a></li>
+      </ul>
+      <p class="subhead">Dataset</p>
+      <ul class="pubs">
+        <li><div><p class="t">KU-BD-Fish: High-Resolution White-Background and Segmented Images for Species Classification</p><p class="a"><b>S. M. Naim</b>, M. A. Rahman, P. Das, A.-A. Nahid</p><p class="v">Mendeley Data · 2025 · 26 species · doi:10.17632/n9m5bywxwc.3</p></div><a class="linkbtn" href="https://doi.org/10.17632/n9m5bywxwc.3" target="_blank" rel="noopener">Open dataset ↗</a></li>
+      </ul>
     </div>
   </section>
 
@@ -527,7 +646,7 @@ img{max-width:100%;display:block}
             <div class="stack"><span>IoT sensors</span><span>Machine Learning</span><span>Drone imagery</span><span>Water quality analytics</span></div>
           </div>
           <div class="results">
-            <div><b>৳200,000</b><span>Funding at Bangladesh Startup Connect 2025, recognised by the ICT Advisor</span></div>
+            <div><b>1st Runner-Up</b><span>Youth Innovation Connect (YIC) Bangladesh 2025, Bangladesh Startup Connect · ৳200,000 prize</span></div>
             <div><b>Finalist</b><span>Startup World Cup Bangladesh 2025, from 4,500+ teams</span></div>
             <div><b>৳40,000</b><span>Pre-seed winner, University Innovation Hub Program</span></div>
           </div>
@@ -581,8 +700,8 @@ img{max-width:100%;display:block}
           <div class="body"><p class="meta">2025 · IEEE Bangladesh Section</p><h3>IEEE Vitality Enhancement Summit</h3><p>Led a pitching team formed from six universities.</p></div>
         </article>
         <article class="photo-card">
-          <figure><img src="connect.webp" alt="Receiving the prize at Bangladesh Startup Connect 2025" loading="lazy"><span class="tag">🏆 1st Runner-Up</span></figure>
-          <div class="body"><p class="meta">2025 · Startup Bangladesh</p><h3>Bangladesh Startup Connect 2025</h3><p>AquaSense won ৳200,000 funding, presented by the ICT Advisor.</p></div>
+          <figure><img src="connect.webp" alt="Receiving the prize at YIC Bangladesh 2025, Bangladesh Startup Connect" loading="lazy"><span class="tag">🏆 1st Runner-Up</span></figure>
+          <div class="body"><p class="meta">2025 · Startup Bangladesh · Bangladesh Startup Connect</p><h3>Youth Innovation Connect (YIC) Bangladesh 2025</h3><p>AquaSense was named 1st Runner-Up and won ৳200,000, presented by the ICT Advisor.</p></div>
         </article>
         <article class="photo-card">
           <figure><img src="uihp.webp" alt="AquaSense team with the 40,000 taka cheque from UIHP" loading="lazy"><span class="tag">🏆 Winner</span></figure>
@@ -646,13 +765,13 @@ img{max-width:100%;display:block}
   <!-- 7 EXPERIENCE -->
   <section class="slide" id="s-experience" data-id="experience" aria-label="Experience">
     <div class="wrap">
-      <div class="slide-head"><div><p class="kicker">Experience</p><h2>Work and leadership</h2></div></div>
+      <div class="slide-head"><div><p class="kicker">Experience</p><h2>Work, research and leadership</h2></div><p>Startup, industry and research work, plus the student organisations I led alongside my studies.</p></div>
       <ol class="timeline">
-        <li><div class="when">2024 – Present</div><div class="body"><h3>Co-founder · <span class="org">AquaSense</span></h3><p>AI and IoT startup for sustainable aquaculture. Raised ৳240,000 in competition funding and led field data collection.</p></div></li>
-        <li><div class="when">Apr 2025 – May 2026</div><div class="body"><h3>Vice Chairperson (Activity) · <span class="org">IEEE KU Student Branch</span></h3><p>Led the branch's activities and programs. Assistant Treasurer before that, from Jul 2024 to Apr 2025.</p></div></li>
-        <li><div class="when">Feb 2025 – Mar 2026</div><div class="body"><h3>Vice President · <span class="org">ROUTER, ECE Club</span></h3><p>Ran the department club and its robotics workshops, after three years as a member.</p></div></li>
-        <li><div class="when">Jan – Feb 2025</div><div class="body"><h3>Data Engineering &amp; Data Science Trainee · <span class="org">Grameenphone Ltd</span></h3><p>Industrial attachment in Dhaka, working with machine learning, SQL and data analysis.</p><img class="tl-img" src="gp.webp" alt="Receiving the industrial attachment certificate at Grameenphone" loading="lazy"></div></li>
-        <li><div class="when">Apr – May 2024</div><div class="body"><h3>Machine Learning Intern · <span class="org">Mentorness</span></h3><p>Remote internship building machine learning and computer vision projects with Python and OpenCV.</p></div></li>
+        <li><div class="when">2024 – Present</div><div class="body"><h3>Co-founder &amp; CEO · <span class="org">AquaSense</span><span class="xtag">Startup</span></h3><p>AI and IoT startup for sustainable aquaculture. Raised ৳240,000 in competition funding and led field data collection.</p></div></li>
+        <li><div class="when">2025</div><div class="body"><h3>Undergraduate Research Assistant · <span class="org">Research and Innovation Centre, Khulna University</span><span class="xtag">Research</span></h3><p>Water-quality and medical machine learning research; released the KU-BD-Fish dataset. <a href="#research" style="color:var(--accent)">See research →</a></p></div></li>
+        <li><div class="when">Apr 2025 – May 2026</div><div class="body"><h3>Vice Chairperson (Activity) · <span class="org">IEEE KU Student Branch</span><span class="xtag">Extracurricular</span></h3><p>Led the branch's activities and programs. Assistant Treasurer before that, from Jul 2024 to Apr 2025.</p></div></li>
+        <li><div class="when">Feb 2025 – Mar 2026</div><div class="body"><h3>Vice President · <span class="org">ROUTER, ECE Club</span><span class="xtag">Extracurricular</span></h3><p>Ran the department club and its robotics workshops, after three years as a member.</p></div></li>
+        <li><div class="when">Jan – Feb 2025</div><div class="body"><h3>Data Engineering &amp; Data Science Trainee · <span class="org">Grameenphone Ltd</span><span class="xtag">Industry</span></h3><p>Industrial attachment in Dhaka, working with machine learning, SQL and data analysis.</p><img class="tl-img" src="gp.webp" alt="Receiving the industrial attachment certificate at Grameenphone" loading="lazy"></div></li>
       </ol>
     </div>
   </section>
@@ -663,10 +782,11 @@ img{max-width:100%;display:block}
       <div class="contact">
         <div>
           <h2>Let's work together.</h2>
-          <p>Want to talk about AI, IoT, robotics or any of my projects? The quickest way to reach me is on LinkedIn.</p>
+          <p>Want to talk about research, AI and robotics, or need help with a website or online presence? Email me or message me on LinkedIn.</p>
         </div>
         <div class="ctas">
-          <a class="btn primary" href="https://www.linkedin.com/in/sm-naim-982341251/" target="_blank" rel="noopener">Message me on LinkedIn ↗</a>
+          <a class="btn primary" href="mailto:smnaim162@gmail.com">Email me</a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/sm-naim-982341251/" target="_blank" rel="noopener">LinkedIn ↗</a>
         </div>
       </div>
       <div class="foot">
@@ -745,7 +865,7 @@ img{max-width:100%;display:block}
   window.addEventListener('resize',function(){go(current,true);});
   window.addEventListener('hashchange',function(){var i=ids.indexOf(location.hash.slice(1));if(i>-1&&i!==current)go(i);});
 
-  var words=['AI Engineer','Researcher','Startup Founder','Robotics Instructor'];
+  var words=['AI Researcher','Web & Digital Builder','Startup Founder'];
   var rw=document.getElementById('roleWord');
   var reduce=false;try{reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(e){}
   if(rw&&!reduce){
